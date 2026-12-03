@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1020">
-  <meta name="description" content="Официальная страница игры «Тетрис 2026»: скачать в RuStore и связаться с поддержкой.">
-  <title>Тетрис 2026 — сайт разработчика</title>
+  <meta name="description" content="Тетрис 2026 и Лунный маникюр — официальные страницы приложений, скачивание в RuStore и связь с поддержкой.">
+  <title>Тетрис 2026 и Лунный маникюр — сайт разработчика</title>
   <style>
     :root {
       color-scheme: dark;
@@ -305,6 +305,76 @@
     .amber { --color: #f6c96b; }
     .green { --color: #77f2c5; }
 
+    .app-title {
+      max-width: 600px;
+      margin: 0;
+      font-size: clamp(56px, 7.2vw, 88px);
+      font-weight: 800;
+      line-height: 0.95;
+      letter-spacing: -0.055em;
+    }
+
+    .app-title span {
+      display: block;
+      margin-top: 10px;
+      color: transparent;
+      -webkit-text-stroke: 1px rgba(245, 247, 255, 0.55);
+      font-weight: 700;
+    }
+
+    .hero-lunar {
+      border-top: 1px solid var(--line);
+    }
+
+    .hero-lunar .eyebrow {
+      color: #c4b5fd;
+    }
+
+    .hero-lunar .button-primary {
+      color: #211737;
+      background: #c4b5fd;
+      box-shadow: 0 12px 30px rgba(167, 139, 250, 0.18);
+    }
+
+    .hero-lunar .button-primary:hover {
+      background: #ddd6fe;
+    }
+
+    .hero-lunar .button:focus-visible {
+      outline-color: rgba(196, 181, 253, 0.55);
+    }
+
+    .lunar-preview {
+      background: linear-gradient(145deg, #292044, #141225);
+      transform: rotate(-2deg);
+    }
+
+    .lunar-preview::before {
+      background: rgba(167, 139, 250, 0.32);
+    }
+
+    .moon-scene {
+      display: grid;
+      place-items: center;
+      aspect-ratio: 1;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      background:
+        radial-gradient(circle at 50% 40%, rgba(196, 181, 253, 0.13), transparent 58%),
+        linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        #0d1020;
+      background-size: auto, 38px 38px, 38px 38px, auto;
+    }
+
+    .moon-icon {
+      width: 92%;
+      height: auto;
+      overflow: visible;
+      filter: drop-shadow(0 0 24px rgba(237, 224, 255, 0.2));
+    }
+
     .support {
       display: flex;
       align-items: center;
@@ -464,9 +534,9 @@
     <header class="header">
       <div class="brand">
         <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-        <span>Тетрис 2026</span>
+        <span>Приложения разработчика</span>
       </div>
-      <p class="header-label">Сайт разработчика</p>
+      <p class="header-label">Тетрис 2026 · Лунный маникюр</p>
     </header>
 
     <main class="card">
@@ -519,10 +589,62 @@
         </div>
       </section>
 
+      <section class="hero hero-lunar" aria-labelledby="lunar-title">
+        <div class="content">
+          <p class="eyebrow">Денежный календарь маникюра</p>
+          <h2 class="app-title" id="lunar-title">Лунный <span>маникюр</span></h2>
+          <p class="description">
+            Выбирайте денежный цвет лака по лунному календарю, получайте финансовые советы и находите идеи для вдохновения и заботы о себе на каждый день.
+          </p>
+          <div class="actions">
+            <a class="button button-primary" href="https://www.rustore.ru/catalog/app/kpv.money.nails" target="_blank" rel="noopener noreferrer">
+              Скачать в RuStore
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10"/>
+              </svg>
+            </a>
+            <a class="button button-secondary" href="mailto:krazh22@vk.com">Связаться с поддержкой</a>
+          </div>
+        </div>
+
+        <div class="preview lunar-preview" aria-hidden="true">
+          <div class="preview-bar">
+            <span>Лунный маникюр</span>
+            <span class="preview-score">Цвет дня</span>
+          </div>
+          <div class="moon-scene">
+            <svg class="moon-icon" viewBox="0 0 320 300" fill="none">
+              <defs>
+                <radialGradient id="moon-surface" cx="0" cy="0" r="1" gradientTransform="translate(104 112) rotate(55) scale(172)">
+                  <stop stop-color="#FFF8E7"/>
+                  <stop offset="0.55" stop-color="#E9D9FA"/>
+                  <stop offset="1" stop-color="#B8A2DC"/>
+                </radialGradient>
+                <mask id="moon-crescent" maskUnits="userSpaceOnUse" x="0" y="0" width="320" height="300">
+                  <rect width="320" height="300" fill="white"/>
+                  <circle cx="192" cy="108" r="92" fill="black"/>
+                </mask>
+              </defs>
+              <g mask="url(#moon-crescent)">
+                <circle cx="140" cy="150" r="98" fill="url(#moon-surface)"/>
+                <circle cx="105" cy="182" r="17" fill="#8E78B4" opacity="0.16"/>
+                <circle cx="92" cy="125" r="10" fill="#8E78B4" opacity="0.13"/>
+                <circle cx="147" cy="215" r="12" fill="#8E78B4" opacity="0.12"/>
+              </g>
+              <path d="M252 47v24M240 59h24" stroke="#F5E9FF" stroke-width="4" stroke-linecap="round"/>
+              <path d="m263 193 5 13 13 5-13 5-5 13-5-13-13-5 13-5 5-13Z" fill="#C4B5FD"/>
+              <circle cx="245" cy="130" r="4" fill="#F6C96B"/>
+              <circle cx="60" cy="55" r="3" fill="#C4B5FD"/>
+              <circle cx="278" cy="96" r="2.5" fill="#F5E9FF"/>
+            </svg>
+          </div>
+        </div>
+      </section>
+
       <section class="support" aria-label="Контакты поддержки">
         <div>
           <p class="support-label">Нужна помощь?</p>
-          <p class="support-text">Напишите нам — поддержка игры всегда на связи.</p>
+          <p class="support-text">Напишите нам — поддержка приложений всегда на связи.</p>
         </div>
         <a class="support-link" href="mailto:krazh22@vk.com">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -534,7 +656,7 @@
       </section>
     </main>
 
-    <footer class="footer">Тетрис 2026 · Сайт разработчика игры</footer>
+    <footer class="footer">Тетрис 2026 · Лунный маникюр · Сайт разработчика</footer>
   </div>
 </body>
 </html>
